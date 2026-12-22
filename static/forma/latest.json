@@ -1,11 +1,11 @@
 {
   "packageName": "pl.forma.trening",
-  "versionCode": 4,
-  "versionName": "0.2.2",
-  "apkUrl": "https://dl.wirelab.pl/forma/forma-4.apk",
-  "apkSha256": "d6ab08945a477fed70aa0a651357895e1536e975cabc90110cdab6e0537b7c75",
-  "size": 4429104,
-  "notes": "Aktualizacje z serwera, poprawki z audytu, mniejsze zużycie baterii",
+  "versionCode": 5,
+  "versionName": "0.2.3",
+  "apkUrl": "https://dl.wirelab.pl/forma/forma-5.apk",
+  "apkSha256": "27f1243b5878cd7bc9845a9cd947616881812163fb2cf9a65923c308a791f3d6",
+  "size": 4445488,
+  "notes": "Forma Plus: 30 dni próby w obu aplikacjach. Mądrzejszy trener ciężaru.",
   "rollback": false,
   "minVersionCode": 0
 }
