@@ -1,11 +1,11 @@
 {
   "packageName": "pl.forma.bieg",
-  "versionCode": 11,
-  "versionName": "0.6.5",
-  "apkUrl": "https://dl.wirelab.pl/forma-bieg/forma-bieg-11.apk",
-  "apkSha256": "31df5302ef5c7cc0fa92e5f2594eeb9095108cac3d7608e03d4ca9d6e7a26321",
-  "size": 53645603,
-  "notes": "Forma Plus: 30 dni próby w obu aplikacjach",
+  "versionCode": 13,
+  "versionName": "0.7.1",
+  "apkUrl": "https://dl.wirelab.pl/forma-bieg/forma-bieg-13.apk",
+  "apkSha256": "f317ac9ea4e5cf400f6620a3f05a4aa7e4414e6969e81f00fb830ba5fb0aea57",
+  "size": 53645915,
+  "notes": "Nowa nazwa i ikona: Kinetra Bieg",
   "rollback": false,
   "minVersionCode": 0
 }
