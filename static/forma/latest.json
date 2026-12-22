@@ -1,11 +1,11 @@
 {
   "packageName": "pl.forma.trening",
-  "versionCode": 5,
-  "versionName": "0.2.3",
-  "apkUrl": "https://dl.wirelab.pl/forma/forma-5.apk",
-  "apkSha256": "27f1243b5878cd7bc9845a9cd947616881812163fb2cf9a65923c308a791f3d6",
-  "size": 4445488,
-  "notes": "Forma Plus: 30 dni próby w obu aplikacjach. Mądrzejszy trener ciężaru.",
+  "versionCode": 6,
+  "versionName": "0.3.0",
+  "apkUrl": "https://dl.wirelab.pl/forma/forma-6.apk",
+  "apkSha256": "040053fdfa107b3287395c81932cdb47765266b7a212dacc40d69db2e6461047",
+  "size": 4445816,
+  "notes": "Nowa nazwa: Kinetra. Dane, kody Plus i aktualizacje bez zmian. Mądrzejszy trener ciężaru: dokładanie w procentach, przerwy i deload.",
   "rollback": false,
   "minVersionCode": 0
 }
