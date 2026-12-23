@@ -1,11 +1,11 @@
 {
   "packageName": "pl.wirelab.vpn",
-  "versionCode": 6,
-  "versionName": "1.1.0",
-  "apkUrl": "https://dl.wirelab.pl/wirelab-vpn/wirelab-vpn-1.1.0.apk",
-  "apkSha256": "332df30602b9b58beb6e064a078dda3cb21ffc2ba3ad980cbf474e0ded3b34d3",
+  "versionCode": 7,
+  "versionName": "1.1.1",
+  "apkUrl": "https://dl.wirelab.pl/wirelab-vpn/wirelab-vpn-1.1.1.apk",
+  "apkSha256": "483056adc14030d6d2461f2cfc368d693c7965d3a56944de11efbc1cf8598f75",
   "size": 7749781,
-  "notes": "Aktualizacje w aplikacji i nowe adresy paneli",
+  "notes": "Próba aktualizacji z aplikacji",
   "rollback": false,
   "minVersionCode": 0
 }
